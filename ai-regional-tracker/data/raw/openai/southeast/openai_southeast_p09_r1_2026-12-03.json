@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 1,
+  "response_text": "In the Southeast US, including Florida, Georgia, and Texas, you have several options for residential pest control. Here are some of the main types:\n\n1. **Professional Pest Control Services:**\n   - Companies like Orkin, Terminix, and Truly Nolen operate widely in the Southeast. They offer comprehensive pest control solutions, including termite, rodent, and insect control.\n   - Local companies may also provide specialized services tailored to regional pests.\n\n2. **DIY Pest Control:**\n   - You can purchase products from stores like Home Depot or Lowe's. These include sprays, traps, and baits for common pests like ants, roaches, and mosquitoes.\n   - Natural remedies, such as essential oils or diatomaceous earth, can be effective for some issues.\n\n3. **Integrated Pest Management (IPM):**\n   - This approach combines preventive measures, monitoring, and controlled use of pesticides. It’s environmentally friendly and focuses on long-term prevention.\n\n4. **Eco-Friendly Services:**\n   - Many companies now offer green pest control solutions that use non-toxic and environmentally safe products.\n\n5. **Seasonal Services:**\n   - Some companies provide seasonal services focusing on pests prevalent during certain times of the year, like mosquitoes in the summer.\n\nWhen choosing a pest control option, consider factors like the severity of the infestation, budget, and personal preferences for chemical versus natural solutions. Always check for licensing and certifications when hiring a professional service.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:24:16+00:00",
+  "has_unknown": true
+}

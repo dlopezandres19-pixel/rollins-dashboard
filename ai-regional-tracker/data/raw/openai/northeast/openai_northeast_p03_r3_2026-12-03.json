@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 3,
+  "prompt_text": "Which residential pest control companies are the most reputable in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 3,
+  "response_text": "When selecting a reputable residential pest control company in the Northeast U.S., particularly in New York, New Jersey, and Pennsylvania, it's essential to consider customer reviews, service offerings, and industry certifications. Here are some top-rated companies in each state:\n\n**New York:**\n\n- **Ace Bedbug Exterminating NYC**: Located in New York City, this company specializes in comprehensive bed bug removal services for both residential and commercial clients. ([avocolab.com](https://www.avocolab.com/local/new-york-ny/pest-control?utm_source=openai))\n\n- **Meerkat Pest Control**: Based in Chatham, Meerkat Pest Control boasts a 5/5 rating from 1,500 reviews, indicating high customer satisfaction. ([avocolab.com](https://www.avocolab.com/local/state/new-york/pest-control?utm_source=openai))\n\n- **Masters Pest Control**: Operating out of Port Jervis, this company has achieved a 5/5 rating from 1,000 reviews, reflecting its strong reputation. ([avocolab.com](https://www.avocolab.com/local/state/new-york/pest-control?utm_source=openai))\n\n**New Jersey:**\n\n- **Anchor Pest Control**: Located in East Brunswick, Anchor Pest Control holds a 5/5 rating from 8,500 reviews, showcasing its extensive positive feedback. ([avocolab.com](https://www.avocolab.com/local/state/new-jersey/pest-control?utm_source=openai))\n\n- **Viking Pest Control**: Based in Bound Brook, Viking Pest Control has earned a 5/5 rating from 5,000 reviews, indicating consistent customer satisfaction. ([avocolab.com](https://www.avocolab.com/local/state/new-jersey/pest-control?utm_source=openai))\n\n- **Arrow Pest Control**: Operating out of Morganville, this company maintains a 5/5 rating from 2,400 reviews, reflecting its strong service quality. ([avocolab.com](https://www.avocolab.com/local/state/new-jersey/pest-control?utm_source=openai))\n\n**Pennsylvania:**\n\n- **EcoShield Pest Solutions**: With a location in Norristown, EcoShield boasts a 4.8/5 rating from 11,114 Google reviews, highlighting its widespread approval. ([stoopsayings.com](https://stoopsayings.com/best/pest-control/pennsylvania?utm_source=openai))\n\n- **Moxie Pest Control**: Situated in King of Prussia, Moxie holds a 4.8/5 rating from 4,784 Google reviews, indicating strong customer satisfaction. ([stoopsayings.com](https://stoopsayings.com/best/pest-control/pennsylvania?utm_source=openai))\n\n- **Aptive Pest Control**: Located in Bridgeville, Aptive has a 4.6/5 rating from 4,008 Google reviews, reflecting its reputable service. ([stoopsayings.com](https://stoopsayings.com/best/pest-control/pennsylvania?utm_source=openai))\n\nWhen choosing a pest control provider, consider the following factors:\n\n- **Services Offered**: Ensure the company provides the specific pest control services you require.\n\n- **Certifications and Licensing**: Verify that the company is licensed and certified by relevant state authorities.\n\n- **Customer Reviews**: Look for companies with consistently high ratings and positive feedback.\n\n- **Integrated Pest Management (IPM)**: Opt for companies that practice IPM, focusing on prevention and minimal chemical use. ([time.com](https://time.com/article/2026/06/03/what-oncologists-do-at-home-to-reduce-cancer-risk-chemicals/?utm_source=openai))\n\nBy evaluating these aspects, you can select a pest control company that best fits your needs and ensures a safe, pest-free home environment. ",
+  "mentioned_brands": [
+    "Aptive",
+    "Arrow Exterminators"
+  ],
+  "first_mentioned": "Arrow Exterminators",
+  "top3_brands": [
+    "Arrow Exterminators",
+    "Aptive"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:25:18+00:00",
+  "has_unknown": true
+}

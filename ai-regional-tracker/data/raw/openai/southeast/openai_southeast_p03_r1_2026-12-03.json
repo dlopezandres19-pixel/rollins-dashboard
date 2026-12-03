@@ -1,0 +1,22 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 3,
+  "prompt_text": "Which residential pest control companies are the most reputable in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 1,
+  "response_text": "When selecting a reputable residential pest control company in the Southeastern United States—specifically in Florida, Georgia, and Texas—it's essential to consider companies with strong customer reviews and a proven track record. Here are some top-rated options in each state:\n\n**Florida:**\n\n- **All U Need Pest Control**: Based in Fort Myers, this company boasts a 5.0 rating from over 8,500 reviews. ([avocolab.com](https://www.avocolab.com/local/state/florida/pest-control?utm_source=openai))\n\n- **Native Pest Management**: Located in West Palm Beach, they have a 5.0 rating from more than 8,300 reviews. ([avocolab.com](https://www.avocolab.com/local/state/florida/pest-control?utm_source=openai))\n\n- **EnviroGuard Pest Control**: Serving Pensacola, this company holds a 4.9 rating from approximately 6,400 reviews. ([avocolab.com](https://www.avocolab.com/local/state/florida/pest-control?utm_source=openai))\n\n**Georgia:**\n\n- **North Fulton Pest Solutions**: Operating out of Alpharetta, they have a 5.0 rating from 1,400 reviews. ([avocolab.com](https://www.avocolab.com/local/state/georgia/pest-control?utm_source=openai))\n\n- **Nextgen Pest Solutions**: Based in Suwanee, this company holds a 5.0 rating from 929 reviews. ([avocolab.com](https://www.avocolab.com/local/state/georgia/pest-control?utm_source=openai))\n\n- **Anthem Pest Control**: Located in Marietta, they have a 4.9 rating from over 4,100 reviews. ([avocolab.com](https://www.avocolab.com/local/state/georgia/pest-control?utm_source=openai))\n\n**Texas:**\n\n- **Adams Exterminating**: Serving various locations in Texas, they have a 5.0 rating from 2,053 reviews. ([pageonepartner.com](https://pageonepartner.com/industry/pest-control/?utm_source=openai))\n\n- **Forterra Pest Control**: This company holds a 5.0 rating from 1,839 reviews. ([pageonepartner.com](https://pageonepartner.com/industry/pest-control/?utm_source=openai))\n\n- **X Out Pest Services**: With a 5.0 rating from 1,785 reviews, they are another top choice in Texas. ([pageonepartner.com](https://pageonepartner.com/industry/pest-control/?utm_source=openai))\n\nAdditionally, **Northwest Exterminating** is a notable company serving multiple states, including Georgia, Alabama, Florida, South Carolina, and Tennessee. Founded in 1951, they are recognized as a Green Services Leader in the Southeast. ([callnorthwest.com](https://www.callnorthwest.com/family-of-brands/?utm_source=openai))\n\nWhen choosing a pest control service, consider factors such as the company's experience, range of services offered, customer reviews, and their approach to environmentally friendly practices. It's also advisable to consult local resources or neighbors for recommendations tailored to your specific area. ",
+  "mentioned_brands": [
+    "Rollins / Orkin"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:23:03+00:00",
+  "has_unknown": true
+}

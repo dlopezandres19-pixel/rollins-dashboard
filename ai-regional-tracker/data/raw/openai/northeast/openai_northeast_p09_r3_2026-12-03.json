@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 3,
+  "response_text": "In the Northeast US, including New York, New Jersey, and Pennsylvania, you have several options for residential pest control. Here's a breakdown:\n\n### 1. **Professional Pest Control Companies:**\n   - **Orkin:** Offers comprehensive pest control services with tailored plans for different types of pests.\n   - **Terminix:** Known for its extensive network and experience in dealing with various pests.\n   - **Ehrlich Pest Control:** Offers environmentally friendly solutions and has a strong presence in the Northeast.\n   - **Western Pest Services:** Provides customized pest management solutions and is well-established in the region.\n\n### 2. **Local Pest Control Services:**\n   - Many local companies offer personalized services and may have specialized knowledge of regional pest issues. Consider checking reviews for companies in your specific area.\n\n### 3. **DIY Pest Control Options:**\n   - **Home Improvement Stores:** Stores like Home Depot and Lowe's carry a variety of DIY pest control products, including sprays, traps, and baits.\n   - **Natural Remedies:** Options like diatomaceous earth, essential oils (such as peppermint or tea tree), and vinegar are popular for smaller infestations.\n\n### 4. **Integrated Pest Management (IPM):**\n   - This approach combines preventive measures, monitoring, and targeted treatments to manage pests while minimizing environmental impact. Many companies offer IPM services.\n\n### 5. **Online Services:**\n   - Subscription-based services provide regular delivery of pest control products tailored to your needs.\n\nWhen choosing a pest control option, consider the type of pest, the severity of the infestation, budget, and any preferences for eco-friendly methods. It’s always a good idea to get multiple quotes and read reviews to ensure you choose the best option for your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:26:32+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 5,
+  "prompt_text": "Which pest control company should I choose for my home in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 2,
+  "response_text": "In the Southeast US, including states like Florida, Georgia, and Texas, you have several reputable pest control options to choose from. Here are some well-regarded companies:\n\n1. **Orkin**: Known for comprehensive pest control services, Orkin offers solutions for termites, mosquitoes, rodents, and more. They have a strong presence across the Southeast.\n\n2. **Terminix**: Another major player, Terminix provides a wide range of services, including termite protection and pest prevention plans tailored to the local climate.\n\n3. **Massey Services**: Particularly prominent in Florida, Massey Services offers pest prevention, termite protection, and lawn care services.\n\n4. **Arrow Exterminators**: Based in Atlanta, Arrow Exterminators is a family-owned company offering pest control, termite protection, and wildlife control services.\n\n5. **Truly Nolen**: Known for their eco-friendly approach, Truly Nolen provides pest and termite control services with an emphasis on environmental responsibility.\n\nWhen choosing a pest control company, consider the following:\n\n- **Local Reviews**: Check online reviews specific to your area to see what other customers have experienced.\n- **Services Offered**: Ensure the company provides the specific services you need (e.g., termite control, mosquito treatment).\n- **Guarantees**: Look for companies that offer satisfaction guarantees or warranties on their services.\n- **Pricing**: Get quotes from a few companies to compare pricing and services offered.\n\nSelecting a company with a good reputation and reliable customer service is key to addressing your pest control needs effectively.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:23:33+00:00",
+  "has_unknown": false
+}

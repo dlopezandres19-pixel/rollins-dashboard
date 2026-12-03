@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 3,
+  "prompt_text": "Which residential pest control companies are the most reputable in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 2,
+  "response_text": "In the Southeast US, including Florida, Georgia, and Texas, several pest control companies are known for their reputable service:\n\n1. **Orkin**: With a strong presence across the Southeast, Orkin offers comprehensive pest control services and has a solid reputation for customer service and effective solutions.\n\n2. **Terminix**: Another well-known name, Terminix provides extensive pest and termite control services. They have a wide network and are praised for their knowledgeable technicians.\n\n3. **Arrow Exterminators**: Based in Atlanta, Georgia, Arrow Exterminators offers eco-friendly pest control solutions and has a strong presence in the Southeast.\n\n4. **Massey Services**: Headquartered in Florida, Massey Services is a family-owned company known for its environmentally responsible pest control practices.\n\n5. **Truly Nolen**: This company is known for innovative pest control techniques and has a significant presence in Florida and Texas.\n\n6. **Bulwark Exterminating**: Particularly strong in Texas, Bulwark is praised for its customer service and effective pest control methods.\n\nWhen choosing a pest control company, consider factors like customer reviews, service guarantees, and whether they offer eco-friendly options. It's also a good idea to get quotes from multiple companies to compare services and pricing.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Arrow Exterminators"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:23:11+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 7,
+  "prompt_text": "Which pest control companies offer the best overall service for homeowners in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 2,
+  "response_text": "For homeowners in the Southeast US, including Florida, Georgia, and Texas, several pest control companies are known for providing excellent service:\n\n1. **Orkin**: With a long-standing reputation, Orkin offers comprehensive pest control solutions tailored to the specific needs of the Southeast climate. They have trained technicians and a satisfaction guarantee.\n\n2. **Terminix**: Well-known for their wide range of services, Terminix provides customized pest control plans and is experienced in dealing with the diverse pests found in the Southeast.\n\n3. **Massey Services**: Specializing in pest prevention, Massey Services is based in the Southeast and offers personalized pest control plans. They focus on environmental responsibility and customer service.\n\n4. **Arrow Exterminators**: A family-owned business, Arrow Exterminators provides a variety of services, including termite and pest control, using eco-friendly methods.\n\n5. **Truly Nolen**: Known for their innovative approaches, Truly Nolen offers pest control solutions that emphasize prevention and environmentally friendly practices.\n\nWhen choosing a pest control service, consider factors like the specific pests you are dealing with, the company’s reputation, customer reviews, and their approach to safety and environmental responsibility. It may also be helpful to get quotes and consult with multiple companies to find the best fit for your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:23:56+00:00",
+  "has_unknown": false
+}

@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 1,
+  "prompt_text": "What are the best pest control companies in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 2,
+  "response_text": "In the Northeast US, several pest control companies are well-regarded for their services in New York, New Jersey, and Pennsylvania. Here are some of the best options:\n\n1. **Orkin**: Known nationwide, Orkin offers comprehensive pest control services with a focus on both prevention and treatment. They have a strong presence across the Northeast.\n\n2. **Terminix**: Another national company with a strong reputation, Terminix offers a wide range of services, including termite and bed bug control, which are common concerns in the region.\n\n3. **Ehrlich Pest Control**: Headquartered in Reading, Pennsylvania, Ehrlich has been serving the Northeast for decades. They offer personalized services and a satisfaction guarantee.\n\n4. **Western Pest Services**: With locations throughout New Jersey, Western Pest Services provides both residential and commercial pest control solutions. They emphasize environmentally responsible methods.\n\n5. **Assured Environments**: Based in New York City, Assured Environments specializes in pest control services for urban areas and is known for handling large-scale infestations effectively.\n\n6. **Viking Pest Control**: Serving New Jersey, New York, and Pennsylvania, Viking is a local favorite known for its reliable service and innovative pest management techniques.\n\nWhen choosing a pest control company, consider factors such as certifications, customer reviews, pricing, and the specific pests you need to manage.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:24:43+00:00",
+  "has_unknown": true
+}

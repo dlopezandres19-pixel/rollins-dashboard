@@ -1,0 +1,27 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 1,
+  "prompt_text": "What are the best pest control companies in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 1,
+  "response_text": "In the Midwest US, including Illinois, Ohio, and Michigan, several pest control companies are highly regarded for their services. Here are some top options:\n\n### Illinois\n1. **Orkin**: Well-known for their comprehensive services and experienced technicians.\n2. **Terminix**: Offers a wide range of pest control solutions with a strong reputation.\n3. **Rose Pest Solutions**: A long-standing company with eco-friendly options.\n\n### Ohio\n1. **Truly Nolen**: Known for innovative pest control techniques and excellent customer service.\n2. **Aptive Environmental**: Offers eco-friendly and customized pest control plans.\n3. **Environmental Pest Management**: Local company with a strong focus on personalized service.\n\n### Michigan\n1. **Orkin**: Consistently reliable with extensive coverage and expertise.\n2. **Eradico Services**: Offers targeted pest management with a focus on quality.\n3. **CJB Pest & Mosquito Control**: Known for effective pest and mosquito solutions.\n\nThese companies are praised for their effective treatments, customer service, and commitment to safety. Always check for the latest reviews and ensure they cover your specific area and pest issues.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:26:47+00:00",
+  "has_unknown": true
+}

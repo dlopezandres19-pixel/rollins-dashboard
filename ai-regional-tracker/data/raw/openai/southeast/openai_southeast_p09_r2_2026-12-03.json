@@ -1,0 +1,27 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 2,
+  "response_text": "In the Southeast US, including states like Florida, Georgia, and Texas, homeowners have several options for residential pest control. Here are the main ones:\n\n1. **Professional Pest Control Services:**\n   - **Terminix** and **Orkin** are two well-known companies that operate nationwide and have a strong presence in the Southeast. They offer comprehensive pest control services for a variety of pests, from termites to mosquitoes.\n   - **Local Companies**: Many local pest control businesses cater specifically to regional pests and might offer more customized services. Examples include **Arrow Exterminators** in Georgia and **Truly Nolen** in Florida.\n\n2. **DIY Pest Control:**\n   - **Products**: Many homeowners opt for DIY solutions using products like sprays, baits, and traps. Brands such as Raid and Hot Shot are widely available at home improvement stores.\n   - **Natural Remedies**: Some prefer using natural remedies like diatomaceous earth, essential oils, or vinegar solutions to deter pests.\n\n3. **Integrated Pest Management (IPM):**\n   - This approach focuses on long-term prevention and control through a combination of techniques like biological control, habitat manipulation, and use of resistant varieties. It's often used by both professional services and environmentally-conscious homeowners.\n\n4. **Preventive Measures:**\n   - Regular home maintenance, such as sealing entry points, maintaining clean yards, and proper waste management, can significantly reduce pest infestations.\n\nWhen choosing a pest control solution, consider factors like the type of pest, severity of the infestation, budget, and environmental impact.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin",
+    "Arrow Exterminators"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:24:20+00:00",
+  "has_unknown": true
+}

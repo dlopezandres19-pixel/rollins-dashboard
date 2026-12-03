@@ -1,0 +1,29 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 3,
+  "prompt_text": "Which residential pest control companies are the most reputable in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 3,
+  "response_text": "In the Southeast US, several pest control companies are known for their reputation and service quality. Here are some of the most reputable ones in Florida, Georgia, and Texas:\n\n1. **Orkin**:\n   - Nationwide presence with strong local services.\n   - Known for comprehensive pest management solutions.\n\n2. **Terminix**:\n   - Offers a wide range of pest control services.\n   - Well-regarded for both residential and commercial pest control.\n\n3. **Arrow Exterminators**:\n   - Family-owned and operates primarily in the Southeast.\n   - Offers environmentally responsible pest control solutions.\n\n4. **Massey Services**:\n   - Based in Florida, providing services across the Southeast.\n   - Known for their detailed pest prevention programs.\n\n5. **Truly Nolen**:\n   - Offers innovative pest control solutions.\n   - Known for their unique approach and customer service.\n\n6. **Aptive Environmental**:\n   - Focuses on eco-friendly pest control solutions.\n   - Well-reviewed for quality service and responsiveness.\n\nWhen choosing a pest control company, it's a good idea to read customer reviews, check for proper licensing and insurance, and compare service offerings and pricing. Additionally, consider asking for a free inspection and quote to better understand the specific needs for your home.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Arrow Exterminators"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:23:14+00:00",
+  "has_unknown": false
+}

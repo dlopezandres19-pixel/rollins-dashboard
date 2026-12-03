@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the West US (California, Washington, Arizona)?",
+  "rep": 1,
+  "response_text": "When comparing pest control companies in the Western U.S., including California, Washington, and Arizona, consider the following reputable options:\n\n1. **Terminix**: Known for their comprehensive pest control services and nationwide coverage. They offer a range of solutions for different pests.\n\n2. **Orkin**: Offers extensive pest control services with a strong emphasis on prevention and long-term management.\n\n3. **Ecola Termite and Pest Control**: Specializes in eco-friendly pest control methods, particularly in California.\n\n4. **Western Exterminator**: Provides customized pest management solutions and has a strong presence in the West Coast.\n\n5. **TruGreen Pest Control**: Offers pest control services along with lawn care, which can be convenient for homeowners.\n\n6. **Moxie Pest Control**: Known for excellent customer service and effective pest management programs.\n\n7. **Green Pest Solutions**: Focuses on environmentally friendly pest control methods.\n\nWhen comparing these companies, consider factors such as:\n\n- The specific pests you need to control\n- Eco-friendly options if important to you\n- Customer reviews and reputation\n- Services offered and guarantees\n- Pricing and contract terms\n\nIt's a good idea to get quotes from multiple companies to compare services and prices.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:30:12+00:00",
+  "has_unknown": true
+}

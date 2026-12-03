@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 7,
+  "prompt_text": "Which pest control companies offer the best overall service for homeowners in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 3,
+  "response_text": "In the Southeast US, including Florida, Georgia, and Texas, several pest control companies are known for offering excellent service to homeowners. Here are some of the top options:\n\n1. **Terminix**: Known for its comprehensive pest control services, Terminix offers treatments for a wide range of pests, including termites, ants, and mosquitoes. They provide customized plans and have a strong presence across the Southeast.\n\n2. **Orkin**: With over a century of experience, Orkin is renowned for its effective pest management solutions. They offer extensive services, including regular inspections and eco-friendly options.\n\n3. **Massey Services**: A regional favorite, Massey Services is based in Florida and offers specialized pest prevention and termite control. They are known for their customer service and integrated pest management approach.\n\n4. **Arrow Exterminators**: Headquartered in Atlanta, Arrow Exterminators provides services across Georgia and other parts of the Southeast. They focus on environmentally responsible pest control solutions.\n\n5. **Truly Nolen**: Recognized for its innovative approaches, Truly Nolen offers pest control services that cover common household pests and termites, with options for green pest control.\n\nWhen choosing a pest control company, consider factors like the specific pests you’re dealing with, customer reviews, service guarantees, and whether the company offers eco-friendly options. It's often helpful to get quotes from a few companies to compare services and pricing.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin",
+    "Massey"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:24:00+00:00",
+  "has_unknown": false
+}

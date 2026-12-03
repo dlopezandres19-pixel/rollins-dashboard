@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 1,
+  "response_text": "In the Northeast US, including New York, New Jersey, and Pennsylvania, there are several options for residential pest control. Here are some of the main ones:\n\n1. **Professional Pest Control Services:**\n   - **Terminix** and **Orkin**: Nationwide companies with comprehensive pest control services, including termite and bed bug treatments.\n   - **Ehrlich Pest Control**: Offers specialized services for various pests and provides environmentally friendly options.\n   - **Western Pest Services**: Known for customized pest management plans and preventive measures.\n\n2. **Local Companies:**\n   - Many local pest control companies offer personalized services and may have more in-depth knowledge of regional pests. Examples include **Assured Environments** in New York and **Cooper Pest Solutions** in New Jersey.\n\n3. **DIY Pest Control:**\n   - Home improvement stores like Home Depot and Lowe's offer a variety of pest control products for DIY solutions.\n   - Products include sprays, traps, and natural remedies like diatomaceous earth.\n\n4. **Integrated Pest Management (IPM):**\n   - Focuses on long-term prevention through a combination of techniques such as biological control, habitat manipulation, and use of resistant varieties.\n\n5. **Natural and Organic Methods:**\n   - Use of essential oils, vinegar, and other natural substances to repel pests.\n   - Companies like **Green Pest Solutions** offer eco-friendly treatments.\n\n6. **Seasonal and Specialty Treatments:**\n   - Some pests require specific treatments at certain times of the year, such as mosquito control in the summer or rodent control in the fall.\n\nWhen choosing a pest control option, consider factors such as the type of pest, your budget, and your preference for eco-friendly solutions. Always research and read reviews to find a reputable service provider.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:26:23+00:00",
+  "has_unknown": true
+}

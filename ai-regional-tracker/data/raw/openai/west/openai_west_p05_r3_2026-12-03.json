@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 5,
+  "prompt_text": "Which pest control company should I choose for my home in the West US (California, Washington, Arizona)?",
+  "rep": 3,
+  "response_text": "When selecting a pest control company for your home in the Western U.S., consider the following reputable options that operate in California, Washington, and Arizona:\n\n1. **Orkin**: Known for comprehensive pest control services, Orkin offers customized solutions and has a strong presence across the Western U.S.\n\n2. **Terminix**: With a wide range of services and a focus on environmentally friendly practices, Terminix is another reliable choice.\n\n3. **Ecola Termite and Pest Control**: Particularly popular in California, Ecola uses eco-friendly methods and offers a range of pest control services.\n\n4. **Western Exterminator**: Known for their expertise and excellent customer service, they provide both residential and commercial pest control.\n\n5. **Truly Nolen**: This company offers innovative pest control solutions and is well-known in the Southwest, including Arizona.\n\nWhen choosing a company, consider factors such as:\n\n- **Service Range**: Ensure they cover your specific area.\n- **Reputation**: Look for customer reviews and ratings.\n- **Eco-Friendly Options**: If important to you, check if they provide green pest control solutions.\n- **Guarantees**: See if they offer any service guarantees or warranties.\n\nIt's also worth getting quotes from a few companies to compare pricing and services.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:29:45+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 1,
+  "response_text": "In the Midwest US, including states like Illinois, Ohio, and Michigan, there are several options for residential pest control. Here are some of the main approaches:\n\n1. **Professional Pest Control Services:**\n   - **Orkin:** Known for comprehensive pest control solutions, including termite, rodent, and insect treatments.\n   - **Terminix:** Offers a wide range of services, including bed bug removal, mosquito control, and wildlife management.\n   - **Ehrlich Pest Control:** Provides pest management services focusing on eco-friendly solutions.\n   - **TruGreen:** While primarily a lawn care service, they also offer pest control options.\n\n2. **DIY Pest Control Products:**\n   - **Insect Sprays and Baits:** Products like Raid or Ortho Home Defense can help control ants, spiders, and other common insects.\n   - **Rodent Traps and Baits:** Brands like Tomcat and Victor offer various traps and bait solutions for mice and rats.\n   - **Natural Remedies:** Using diatomaceous earth or essential oils like peppermint can be effective for minor infestations.\n\n3. **Preventative Measures:**\n   - **Sealing Entry Points:** Caulking cracks and sealing around windows and doors can prevent pests from entering.\n   - **Regular Cleaning:** Keeping your home clean and free of food debris can deter pests.\n   - **Yard Maintenance:** Regularly trimming bushes and keeping grass short reduces hiding spots for pests.\n\n4. **Integrated Pest Management (IPM):**\n   - This approach combines biological, cultural, physical, and chemical tools to manage pests in an economical and environmentally friendly way. Many local cooperative extension offices provide resources and guidance on IPM.\n\nWhen choosing a service or method, consider the type of pest, the severity of the infestation, and any environmental concerns you might have. It's often helpful to consult with a local pest control expert who understands the specific pest challenges in your area.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:28:23+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,29 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 4,
+  "prompt_text": "What are the leading residential pest control companies in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 1,
+  "response_text": "In the Southeast US, including Florida, Georgia, and Texas, several leading residential pest control companies are known for their services:\n\n1. **Orkin**: With a strong presence across the Southeast, Orkin offers comprehensive pest control services and has a reputation for effective treatments and excellent customer service.\n\n2. **Terminix**: Another major player, Terminix provides a wide range of pest control solutions, including termite and mosquito control, with a focus on prevention and maintenance.\n\n3. **Arrow Exterminators**: Based in Georgia, Arrow Exterminators is known for its eco-friendly approach and offers services throughout the Southeast, including Florida and Texas.\n\n4. **Massey Services**: Particularly strong in Florida, Massey Services provides pest control, termite protection, and landscape services, emphasizing environmentally responsible practices.\n\n5. **Truly Nolen**: With a more localized focus, Truly Nolen delivers pest and termite control services, known for their distinctive yellow mouse cars and effective treatment plans.\n\n6. **Aptive Environmental**: Known for its commitment to eco-friendly products, Aptive Environmental provides comprehensive pest control services with a focus on customer satisfaction.\n\nThese companies are reputable and have a strong presence in the Southeast, making them reliable options for residential pest control needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Arrow Exterminators"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:23:18+00:00",
+  "has_unknown": false
+}

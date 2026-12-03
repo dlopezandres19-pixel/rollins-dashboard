@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the West US (California, Washington, Arizona)?",
+  "rep": 3,
+  "response_text": "When choosing a pest control provider in the Western U.S., you have several reputable companies to consider. Here are some options you might compare:\n\n1. **Orkin**: Known for its extensive experience and comprehensive pest control services, including termite and bed bug treatments.\n\n2. **Terminix**: Offers a wide range of services with a focus on preventive measures and customized plans.\n\n3. **Ehrlich**: Provides eco-friendly options and has a strong reputation for customer service.\n\n4. **Western Exterminator**: Particularly popular in California, known for effective and environmentally responsible pest control solutions.\n\n5. **Truly Nolen**: Offers a unique four-seasons approach and a variety of pest control services.\n\n6. **Local Options**: \n   - In California, consider companies like Clark Pest Control.\n   - In Washington, look into EcoShield Pest Control for environmentally friendly services.\n   - In Arizona, Green Home Pest Control is a popular local choice.\n\nWhen comparing, consider factors such as the types of pests they specialize in, customer reviews, pricing, and the methods they use. It's also a good idea to request quotes and ask about guarantees or follow-up services.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:30:20+00:00",
+  "has_unknown": true
+}

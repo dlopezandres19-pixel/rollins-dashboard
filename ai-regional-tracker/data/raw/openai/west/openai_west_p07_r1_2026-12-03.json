@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 7,
+  "prompt_text": "Which pest control companies offer the best overall service for homeowners in the West US (California, Washington, Arizona)?",
+  "rep": 1,
+  "response_text": "For homeowners in the western U.S. states like California, Washington, and Arizona, several pest control companies are known for offering reliable and effective services:\n\n1. **Orkin**: Nationwide presence with a strong reputation for comprehensive pest control solutions and excellent customer service. They offer tailored plans for different pest issues.\n\n2. **Terminix**: Another well-known company that provides extensive pest control services, including termite and bed bug solutions. They offer guarantees and have a wide range of services.\n\n3. **Ehrlich**: Part of Rentokil, Ehrlich offers localized pest management services with a focus on environmentally friendly practices. They have a strong presence in California and other western states.\n\n4. **Western Exterminator**: Known for their reliable service in California, they offer customized pest control plans and have a long-standing reputation in the region.\n\n5. **Truly Nolen**: Offers a variety of pest control services with a focus on eco-friendly solutions. They are well-regarded for their customer service and innovative approaches.\n\n6. **Clark Pest Control**: Primarily serving California and nearby areas, Clark Pest Control is locally focused with a strong reputation for effective pest management solutions.\n\nWhen choosing a pest control service, consider factors such as customer reviews, the specific pests you’re dealing with, and any eco-friendly practices the company may offer. It's also a good idea to get quotes from multiple companies to compare services and prices.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:30:00+00:00",
+  "has_unknown": true
+}

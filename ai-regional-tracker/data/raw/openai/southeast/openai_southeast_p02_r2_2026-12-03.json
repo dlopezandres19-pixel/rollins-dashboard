@@ -1,0 +1,29 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 2,
+  "prompt_text": "What pest control company would you recommend for a homeowner in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 2,
+  "response_text": "For homeowners in the Southeast US, including Florida, Georgia, and Texas, several pest control companies are well-regarded for their services:\n\n1. **Terminix**: Known for its comprehensive pest control solutions, Terminix offers services for a wide range of pests and has a strong presence throughout the Southeast.\n\n2. **Orkin**: With over a century of experience, Orkin provides robust pest control plans and is renowned for its customer service and expertise in handling various pest issues.\n\n3. **Truly Nolen**: This company offers eco-friendly pest control solutions and is popular for its innovative approaches to pest management.\n\n4. **Arrow Exterminators**: Based in Atlanta, Arrow Exterminators is a family-owned company with extensive services across the Southeast, specializing in termites, mosquitoes, and wildlife control.\n\n5. **Massey Services**: Particularly strong in Florida, Massey Services offers pest prevention and landscape care, focusing on long-term solutions.\n\n6. **Aptive Environmental**: Known for their commitment to environmentally friendly practices, Aptive offers customized pest control plans with a focus on sustainability.\n\nConsider reaching out to a few of these companies for quotes and to discuss their specific services to find the best fit for your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:22:55+00:00",
+  "has_unknown": false
+}

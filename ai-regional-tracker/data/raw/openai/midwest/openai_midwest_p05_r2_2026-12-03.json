@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 5,
+  "prompt_text": "Which pest control company should I choose for my home in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 2,
+  "response_text": "When choosing a pest control company in the Midwest, including Illinois, Ohio, and Michigan, consider the following well-regarded options:\n\n1. **Orkin**: Known for its comprehensive pest control services and experienced technicians, Orkin offers various treatment plans tailored to specific pest problems.\n\n2. **Terminix**: This company provides extensive pest control solutions with a focus on termite protection and prevention, backed by a strong guarantee.\n\n3. **TruGreen**: Although primarily known for lawn care, TruGreen also offers pest control services, particularly for outdoor pests and mosquito management.\n\n4. **Local Companies**: Sometimes local companies can offer more personalized service. Look for well-reviewed local options like Rose Pest Solutions or Griffin Pest Solutions in Michigan.\n\n5. **Aptive Environmental**: Known for eco-friendly practices, Aptive offers innovative pest control solutions that are environmentally conscious.\n\nWhen selecting a company, consider factors such as:\n\n- **Reputation and Reviews**: Check online reviews and ratings to gauge customer satisfaction.\n- **Licensing and Certification**: Ensure the company is licensed and certified to operate in your state.\n- **Guarantee and Warranty**: Look for companies that offer satisfaction guarantees or warranties on their services.\n- **Cost**: Obtain quotes from multiple companies to compare pricing and services offered.\n- **Customer Service**: Evaluate their responsiveness and willingness to answer questions.\n\nIt might be helpful to get quotes and consultations from a few companies to better understand your specific needs and options.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:27:40+00:00",
+  "has_unknown": true
+}

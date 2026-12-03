@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 5,
+  "prompt_text": "Which pest control company should I choose for my home in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 2,
+  "response_text": "When choosing a pest control company in the Northeast US, you have several reputable options to consider. Here are some highly regarded companies that operate in New York, New Jersey, and Pennsylvania:\n\n1. **Terminix**: Known for their comprehensive pest control services, including treatments for termites, bed bugs, and rodents. They offer both residential and commercial solutions.\n\n2. **Orkin**: Offers a wide range of pest control services with a focus on integrated pest management. They have a strong reputation and provide customized plans.\n\n3. **Ehrlich Pest Control**: With a long history in the industry, Ehrlich offers local expertise and a satisfaction guarantee. They provide services for various pests including ants, termites, and wildlife.\n\n4. **ABC Pest Control**: A family-owned business that offers personalized services with a focus on environmentally friendly solutions.\n\n5. **Viking Pest Control**: Servicing New Jersey and parts of New York and Pennsylvania, Viking provides comprehensive pest management with options for green pest control methods.\n\nWhen selecting a company, consider the following:\n\n- **Reviews and Reputation**: Check online reviews and ask for recommendations from friends or neighbors.\n- **Certifications and Licensing**: Ensure the company is licensed and certified in your state.\n- **Cost and Contracts**: Compare pricing and contract terms, ensuring there are no hidden fees.\n- **Customer Service**: Look for companies that offer good customer support and have knowledgeable technicians.\n\nIt's also wise to contact a few companies for quotes and consultations to find the best fit for your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:25:39+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 2,
+  "response_text": "When choosing a pest control provider in the Southeast US—specifically in Florida, Georgia, and Texas—consider comparing the following companies:\n\n1. **Terminix**: A well-known national provider with a wide range of services, including termite and mosquito control.\n\n2. **Orkin**: Offers comprehensive pest control solutions and has a strong presence in the Southeast.\n\n3. **TruGreen**: While primarily focused on lawn care, they offer pest control services that can be bundled with other lawn treatments.\n\n4. **Arrow Exterminators**: A family-owned business with a strong reputation in the Southeast, providing eco-friendly options.\n\n5. **Massey Services**: Known for their thorough approach and commitment to customer service, with a focus on prevention.\n\n6. **Truly Nolen**: Offers innovative pest control solutions and has a strong presence in Florida and other southeastern states.\n\n7. **Local Providers**: Each state has reputable local companies that might offer personalized service and competitive pricing.\n\nWhen comparing these companies, consider factors such as pricing, customer reviews, service guarantees, and their methods for dealing with specific pests common in your area. It's also a good idea to check if they offer free inspections or consultations.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin",
+    "Arrow Exterminators"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:24:08+00:00",
+  "has_unknown": false
+}

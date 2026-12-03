@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 1,
+  "prompt_text": "What are the best pest control companies in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 2,
+  "response_text": "Here are some highly regarded pest control companies in the Southeast US, specifically in Florida, Georgia, and Texas:\n\n### Florida\n1. **Truly Nolen Pest & Termite Control**\n   - Offers comprehensive pest control services including termite and rodent control.\n   \n2. **Massey Services**\n   - Known for their environmentally friendly pest prevention methods.\n\n3. **Hulett Environmental Services**\n   - Provides eco-friendly pest control solutions and a variety of services.\n\n### Georgia\n1. **Arrow Exterminators**\n   - Family-owned with a wide range of pest control services, including mosquito and termite control.\n\n2. **Orkin**\n   - Offers extensive pest control services with a strong presence across Georgia.\n\n3. **Breda Pest Management**\n   - Known for their innovative technology and termite control services.\n\n### Texas\n1. **ABC Home & Commercial Services**\n   - Provides a variety of pest control services and is known for great customer service.\n\n2. **The Bug Master**\n   - Offers customized pest control solutions for both residential and commercial properties.\n\n3. **Terminix**\n   - Well-known for its comprehensive pest control services and nationwide presence.\n\nThese companies are recognized for their professional services and customer satisfaction. It's always a good idea to check reviews and get quotes to find the best fit for your specific needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Truly Nolen",
+  "top3_brands": [
+    "Truly Nolen",
+    "Massey",
+    "Arrow Exterminators"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:22:43+00:00",
+  "has_unknown": true
+}

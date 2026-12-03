@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the West US (California, Washington, Arizona)?",
+  "rep": 2,
+  "response_text": "When considering pest control companies in the Western U.S. states like California, Washington, and Arizona, it's a good idea to compare a few well-known and reputable providers. Here are some options to consider:\n\n1. **Terminix**: Known for comprehensive pest control services, including termite and bed bug treatments. They offer customized plans and have a strong presence across the Western U.S.\n\n2. **Orkin**: Offers a wide range of pest control solutions with a focus on prevention and education. They are well-regarded for their customer service and effective treatments.\n\n3. **Ecolab**: Specializes in both residential and commercial pest control solutions and emphasizes environmentally friendly practices.\n\n4. **Western Exterminator**: Particularly strong in California, they have a long-standing reputation for effective pest management and personalized service.\n\n5. **Truly Nolen**: Offers a variety of pest control services and is known for their innovative approaches and use of natural products.\n\n6. **Clark Pest Control**: Based in California, they offer a wide range of services and have a strong regional reputation for quality service.\n\n7. **Green Pest Solutions**: Focuses on eco-friendly pest control methods, which might be appealing if you are looking for sustainable options.\n\n8. **Presto-X**: Offers pest management solutions tailored to specific needs and is known for their customer satisfaction.\n\nWhen comparing these companies, consider factors such as customer reviews, service guarantees, pricing, and their approach to environmentally friendly practices. It's also helpful to get quotes from multiple providers to ensure you're getting the best service for your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:30:15+00:00",
+  "has_unknown": true
+}

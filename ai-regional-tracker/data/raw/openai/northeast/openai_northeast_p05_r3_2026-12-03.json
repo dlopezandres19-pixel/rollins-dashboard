@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 5,
+  "prompt_text": "Which pest control company should I choose for my home in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 3,
+  "response_text": "Choosing the right pest control company in the Northeast US involves considering several factors like reputation, services offered, and customer feedback. Here are a few well-regarded options in New York, New Jersey, and Pennsylvania:\n\n1. **Orkin**: Known for comprehensive pest control services and a strong reputation across the US. They offer customized plans and have extensive experience handling a variety of pests.\n\n2. **Terminix**: Another nationwide company with a strong presence in the Northeast. They offer a wide range of pest control solutions and have a satisfaction guarantee.\n\n3. **Ehrlich Pest Control**: Based in Reading, PA, Ehrlich has been serving the Northeast for decades. They provide eco-friendly options and have a strong focus on customer service.\n\n4. **Western Pest Services**: Operating primarily in the Northeast, they offer both residential and commercial pest control with a focus on integrated pest management.\n\n5. **Assured Environments**: Based in New York City, they specialize in both residential and commercial pest control, offering green solutions and customized plans.\n\nWhen choosing a company, consider getting multiple quotes, checking online reviews, and asking for references to ensure you find the best fit for your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:25:43+00:00",
+  "has_unknown": true
+}

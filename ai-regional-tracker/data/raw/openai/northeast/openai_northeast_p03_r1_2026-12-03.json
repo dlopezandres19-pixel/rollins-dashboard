@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 3,
+  "prompt_text": "Which residential pest control companies are the most reputable in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 1,
+  "response_text": "When selecting a reputable residential pest control company in the Northeast U.S., particularly in New York, New Jersey, and Pennsylvania, it's essential to consider customer reviews, service offerings, and licensing. Here are some top-rated companies in each state:\n\n**New York:**\n\n- **Ace Bedbug Exterminating NYC**: Located in New York City, this company specializes in comprehensive bed bug removal services for both residential and commercial clients. They have a 5.0 rating based on 493 reviews. ([avocolab.com](https://www.avocolab.com/local/new-york-ny/pest-control?utm_source=openai))\n\n- **Meerkat Pest Control**: Based in Chatham, Meerkat Pest Control boasts a 5.0 rating from 1,500 reviews, indicating high customer satisfaction. ([avocolab.com](https://www.avocolab.com/local/state/new-york/pest-control?utm_source=openai))\n\n- **Masters Pest Control**: Operating out of Port Jervis, this company has achieved a 5.0 rating from 1,000 reviews, reflecting their commitment to quality service. ([avocolab.com](https://www.avocolab.com/local/state/new-york/pest-control?utm_source=openai))\n\n**New Jersey:**\n\n- **Anchor Pest Control**: Located in East Brunswick, Anchor Pest Control has an impressive 5.0 rating from 8,500 reviews, highlighting their extensive experience and customer satisfaction. ([avocolab.com](https://www.avocolab.com/local/state/new-jersey/pest-control?utm_source=openai))\n\n- **Viking Pest Control**: Based in Bound Brook, Viking Pest Control also holds a 5.0 rating from 5,000 reviews, indicating consistent quality service. ([avocolab.com](https://www.avocolab.com/local/state/new-jersey/pest-control?utm_source=openai))\n\n- **Arrow Pest Control**: Operating in Morganville, Arrow Pest Control has a 5.0 rating from 2,400 reviews, showcasing their reliability and effectiveness. ([avocolab.com](https://www.avocolab.com/local/state/new-jersey/pest-control?utm_source=openai))\n\n**Pennsylvania:**\n\n- **Ninefold Pest**: Serving Pittston in Luzerne County, Ninefold Pest has a 4.8 rating from 921 reviews. They offer residential and commercial pest control with same-day service and free inspections. ([nepapestcontrol.com](https://nepapestcontrol.com/companies?utm_source=openai))\n\n- **Ehrlich Pest Control**: Located in East Stroudsburg, Monroe County, Ehrlich Pest Control holds a 4.7 rating from 490 reviews. They provide free inspections and customized treatment plans. ([nepapestcontrol.com](https://nepapestcontrol.com/companies?utm_source=openai))\n\n- **Terminix**: Operating in Olyphant, Lackawanna County, Terminix has a 4.6 rating from 530 reviews. They offer a range of services, including pest, termite, bed bug, rodent, and wildlife control. ([nepapestcontrol.com](https://nepapestcontrol.com/companies?utm_source=openai))\n\nWhen choosing a pest control provider, consider the specific pest issues you're facing, the company's areas of expertise, and their proximity to your location. It's also advisable to verify their licensing and inquire about any guarantees or follow-up services they offer. ",
+  "mentioned_brands": [
+    "Rentokil / Terminix",
+    "Arrow Exterminators"
+  ],
+  "first_mentioned": "Arrow Exterminators",
+  "top3_brands": [
+    "Arrow Exterminators",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:25:05+00:00",
+  "has_unknown": true
+}

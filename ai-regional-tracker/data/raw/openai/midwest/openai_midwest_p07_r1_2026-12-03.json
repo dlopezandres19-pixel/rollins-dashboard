@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 7,
+  "prompt_text": "Which pest control companies offer the best overall service for homeowners in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 1,
+  "response_text": "When looking for pest control companies in the Midwest, including Illinois, Ohio, and Michigan, several companies are known for their quality service:\n\n1. **Orkin**: A nationally recognized brand, Orkin offers comprehensive pest control services with customized plans for various pests. They have a strong presence in the Midwest and are known for their reliability and effective solutions.\n\n2. **Terminix**: Another well-known national company, Terminix provides a wide range of pest control services with a focus on termite control. They offer plans tailored to different pest issues and have a strong reputation for customer service.\n\n3. **TruGreen**: While primarily known for lawn care, TruGreen also offers pest control services, particularly outdoor pest management, which can be ideal for homeowners with yard concerns.\n\n4. **Rose Pest Solutions**: Based in the Midwest, Rose Pest Solutions has been operating for over 150 years. They offer environmentally friendly pest control services and have a strong local reputation in Illinois, Ohio, and Michigan.\n\n5. **EnviroPest**: This company offers both residential and commercial pest control services with a focus on environmentally responsible methods. They have a strong presence in the Midwest and are known for friendly service.\n\nWhen choosing a pest control company, consider factors such as the specific pest problems you face, the company’s reputation, their service guarantees, and customer reviews. It's also a good idea to get quotes from multiple providers to compare pricing and services.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:27:59+00:00",
+  "has_unknown": true
+}

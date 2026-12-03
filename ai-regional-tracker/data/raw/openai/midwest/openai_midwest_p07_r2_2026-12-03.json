@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 7,
+  "prompt_text": "Which pest control companies offer the best overall service for homeowners in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 2,
+  "response_text": "In the Midwest, several pest control companies are known for providing excellent service to homeowners:\n\n1. **Orkin**: Known for its comprehensive pest control services, Orkin has a strong presence in the Midwest. They offer customized plans, a satisfaction guarantee, and experienced technicians.\n\n2. **Terminix**: Another nationwide provider, Terminix offers extensive services and expertise in dealing with a variety of pests. They provide tailored solutions and have a strong reputation for customer service.\n\n3. **TruGreen**: While primarily known for lawn care, TruGreen also offers pest control services, particularly for outdoor pests. Their integrated approach can be beneficial for homeowners looking for both lawn and pest control.\n\n4. **Ehrlich Pest Control**: Part of the Rentokil family, Ehrlich offers comprehensive pest management services with eco-friendly options. They are known for their reliable service and commitment to customer satisfaction.\n\n5. **Local Companies**: Often, local companies can provide personalized service and expertise about local pest issues. Examples include Rose Pest Solutions in Michigan and Insight Pest Solutions in Ohio.\n\nWhen choosing a pest control service, consider factors such as the company’s reputation, the range of services offered, eco-friendly options, pricing, and guarantees. Reading customer reviews and getting quotes from multiple providers can also help in making an informed decision.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:28:03+00:00",
+  "has_unknown": true
+}

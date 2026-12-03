@@ -1,0 +1,27 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 6,
+  "prompt_text": "What are the best national pest control companies operating in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 1,
+  "response_text": "Here are some of the top national pest control companies operating in the Southeast US, including Florida, Georgia, and Texas:\n\n1. **Terminix**: Known for comprehensive pest control services, including termite and bed bug treatments. They offer customized plans and have a strong presence in the Southeast.\n\n2. **Orkin**: Offers a wide range of pest control services with highly trained technicians. They provide treatment for termites, rodents, mosquitos, and more.\n\n3. **Ehrlich (part of Rentokil)**: Provides both residential and commercial pest control services. They are known for their environmentally friendly approaches.\n\n4. **Truly Nolen**: Offers pest control solutions for insects, rodents, and termites. They are known for their innovative techniques and customer service.\n\n5. **Massey Services**: Although smaller than some of the other national brands, Massey is well-regarded in the Southeast for their pest prevention programs and lawn care services.\n\nThese companies have extensive experience and offer various treatment options tailored to regional pest issues. It's a good idea to contact them for quotes and to discuss your specific needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:23:41+00:00",
+  "has_unknown": false
+}

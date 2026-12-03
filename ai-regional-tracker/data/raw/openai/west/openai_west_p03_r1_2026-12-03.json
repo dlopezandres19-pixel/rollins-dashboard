@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 3,
+  "prompt_text": "Which residential pest control companies are the most reputable in the West US (California, Washington, Arizona)?",
+  "rep": 1,
+  "response_text": "When selecting a reputable residential pest control company in the Western United States—specifically in California, Washington, and Arizona—it's essential to consider both national providers with extensive experience and local companies known for their exceptional service. Here are some top-rated options:\n\n**National Pest Control Companies:**\n\n1. **Terminix**: Recognized for comprehensive treatment plans and extensive experience with termites, bed bugs, and cockroaches. Terminix offers a money-back guarantee on most services and holds certifications from organizations like the National Pest Management Association (NPMA). ([thisoldhouse.com](https://www.thisoldhouse.com/pest-control/best-pest-control-companies?utm_source=openai))\n\n2. **Orkin**: With a strong presence across the U.S., Orkin provides a range of pest control services and has received high ratings in various California cities. ([contractorsranked.com](https://www.contractorsranked.com/pest-control/california?utm_source=openai))\n\n**Top-Rated Local Pest Control Companies:**\n\n*California:*\n\n- **Thrasher Pest Control**: Based in San Diego, Thrasher Pest Control boasts a 5.0-star rating on Google from over 3,200 reviews, indicating high customer satisfaction. ([reviews.grades.com](https://reviews.grades.com/pest-control/ca/?utm_source=openai))\n\n- **Mission Pest Control**: Also located in San Diego, Mission Pest Control has a 4.9-star rating from nearly 6,000 reviews, reflecting a strong reputation in the community. ([reviews.grades.com](https://reviews.grades.com/pest-control/ca/?utm_source=openai))\n\n*Arizona:*\n\n- **Blue Sky Pest Control**: Ranked as the top pest control company in Arizona for 2026, Blue Sky offers services including general pest control, termite control, and rodent control. ([azbigmedia.com](https://azbigmedia.com/business/ranking-arizona-2026/ranking-arizona-top-10-pest-control-companies-for-2026/?utm_source=openai))\n\n- **Armor Pest Control**: Listed as the second top pest control company in Arizona for 2026, Armor Pest Control provides comprehensive pest management services. ([azbigmedia.com](https://azbigmedia.com/business/ranking-arizona-2026/ranking-arizona-top-10-pest-control-companies-for-2026/?utm_source=openai))\n\n*Washington:*\n\n- **Croach® Pest Control**: Serving the Seattle area, Croach® Pest Control offers customized pest management solutions and has been highlighted for its effective services.\n\nWhen choosing a pest control provider, consider factors such as the company's experience with specific pests common in your area, customer reviews, service guarantees, and whether they offer environmentally friendly treatment options. It's advisable to contact multiple companies to compare services and pricing to find the best fit for your needs. ",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:29:08+00:00",
+  "has_unknown": true
+}

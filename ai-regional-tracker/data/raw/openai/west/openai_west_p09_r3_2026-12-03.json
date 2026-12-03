@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the West US (California, Washington, Arizona)?",
+  "rep": 3,
+  "response_text": "In the Western US, including states like California, Washington, and Arizona, there are several popular pest control options for residential properties:\n\n1. **Professional Pest Control Services**: Many companies offer comprehensive pest management services. Some well-known options include:\n   - **Orkin**\n   - **Terminix**\n   - **Rentokil**\n   - **Ehrlich Pest Control**\n\n2. **Local Pest Control Providers**: Each state and city will have local companies specializing in regional pest issues. These can be more tailored to specific local pests.\n\n3. **Eco-Friendly and Organic Options**: As environmental consciousness grows, many companies now offer green pest control solutions using natural and non-toxic products.\n\n4. **DIY Solutions**: Homeowners can also consider DIY methods using traps, sprays, and natural repellents like diatomaceous earth or essential oils (e.g., peppermint or tea tree oil).\n\n5. **Integrated Pest Management (IPM)**: This approach combines different strategies for long-term pest prevention, focusing on environmental management and minimal pesticide use.\n\nWhen choosing a service, consider factors such as the type of pest, level of infestation, budget, and your preference for eco-friendly options. Checking reviews and asking for recommendations can also help in selecting a reliable provider.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:30:31+00:00",
+  "has_unknown": true
+}

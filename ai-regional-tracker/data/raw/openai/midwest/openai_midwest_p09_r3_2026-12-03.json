@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 3,
+  "response_text": "In the Midwest US, including Illinois, Ohio, and Michigan, residents have several options for residential pest control. Here are the main ones:\n\n1. **Professional Pest Control Services:**\n   - Companies like Orkin, Terminix, and Rentokil offer comprehensive pest control services with tailored plans for various pests.\n   - Local companies often provide personalized services. For example, Rose Pest Solutions and Griffin Pest Solutions are well-known in the region.\n\n2. **DIY Pest Control:**\n   - Hardware and home improvement stores like Home Depot and Lowe’s offer a variety of DIY pest control products, such as sprays, traps, and powders.\n   - Online retailers, including Amazon, provide a wide range of products specifically designed for different pests.\n\n3. **Integrated Pest Management (IPM):**\n   - Many companies offer IPM services, focusing on long-term prevention through habitat management and minimal use of chemicals.\n   - This approach is eco-friendly and often involves regular monitoring and maintenance.\n\n4. **Natural and Organic Solutions:**\n   - Some services specialize in natural or organic pest control, using products that are less harmful to the environment and pets.\n   - DIY options include natural remedies such as essential oils, diatomaceous earth, and vinegar solutions.\n\n5. **Preventive Measures:**\n   - Regular home maintenance, such as sealing cracks, proper waste management, and keeping the yard tidy, can help prevent infestations.\n\nWhen selecting a pest control option, consider the type of pest, severity of the problem, budget, and personal preferences regarding chemical use. Always check reviews and ask for references when choosing a professional service.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:28:31+00:00",
+  "has_unknown": true
+}

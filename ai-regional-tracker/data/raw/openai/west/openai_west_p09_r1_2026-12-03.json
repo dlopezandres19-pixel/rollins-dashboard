@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the West US (California, Washington, Arizona)?",
+  "rep": 1,
+  "response_text": "In the western US states like California, Washington, and Arizona, there are several popular options for residential pest control. Here are some of the main ones:\n\n1. **Terminix**: A well-known company offering comprehensive pest control services, including termite protection, bed bug removal, and general insect control.\n\n2. **Orkin**: Offers a range of pest control services with customized plans for different types of pests, including termites, rodents, and insects.\n\n3. **Ecolab**: Specializes in both residential and commercial pest control solutions, focusing on environmentally friendly practices.\n\n4. **Rentokil**: Provides pest control services with a focus on integrated pest management techniques, offering solutions for insects, rodents, and more.\n\n5. **Local Companies**: Many local pest control companies offer personalized services. These can often be more tailored to the specific pest issues common in the area.\n\n6. **DIY Solutions**: For minor issues, there are various DIY products available, such as traps, sprays, and natural remedies. These can be found at home improvement stores.\n\n7. **Natural and Organic Options**: Some companies specialize in eco-friendly and organic pest control methods, which can be appealing to those concerned about chemical use.\n\nWhen choosing a pest control service, consider factors like the type of pests you're dealing with, budget, environmental impact, and service reviews. It's often beneficial to get multiple quotes and inquire about guarantees or follow-up services.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:30:23+00:00",
+  "has_unknown": false
+}

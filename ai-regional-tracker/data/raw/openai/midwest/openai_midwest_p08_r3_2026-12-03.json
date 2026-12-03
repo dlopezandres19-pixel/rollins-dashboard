@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 3,
+  "response_text": "When choosing a pest control provider in the Midwest, particularly in Illinois, Ohio, and Michigan, consider comparing the following companies:\n\n1. **Orkin**: Known for its comprehensive pest control services and strong reputation across the U.S.\n\n2. **Terminix**: Offers a wide range of pest management solutions with extensive experience in the industry.\n\n3. **TruGreen**: While primarily a lawn care company, they also offer pest control services that target outdoor pests.\n\n4. **Ehrlich Pest Control**: Provides customized pest management plans and has a strong presence in several states.\n\n5. **Rose Pest Solutions**: As one of the oldest pest control companies in the U.S., they offer a variety of services and have local expertise.\n\n6. **Truly Nolen**: Known for environmentally friendly solutions and comprehensive pest control options.\n\n7. **Local Providers**: Consider looking into local companies that may offer personalized service and competitive rates. Local providers often have specific knowledge about regional pests.\n\nWhen comparing these companies, consider factors like service offerings, pricing, customer reviews, guarantees, and eco-friendly practices. It's also a good idea to request quotes and consultations to better understand what each company offers.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:28:18+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 4,
+  "prompt_text": "What are the leading residential pest control companies in the West US (California, Washington, Arizona)?",
+  "rep": 1,
+  "response_text": "In the Western U.S., including California, Washington, and Arizona, several leading residential pest control companies stand out:\n\n1. **Orkin**: Known for its comprehensive pest management services, Orkin offers treatments for a wide range of pests and provides ongoing prevention plans.\n\n2. **Terminix**: Another major player, Terminix, provides extensive pest control solutions, including termite and bed bug treatments, along with regular maintenance services.\n\n3. **Ehrlich (Western Exterminator)**: Particularly well-regarded in California, Western Exterminator has a strong reputation for effective pest control and customer service.\n\n4. **Rentokil**: Operating in various regions, Rentokil provides tailored solutions for residential pest issues and is known for its environmentally friendly practices.\n\n5. **Truly Nolen**: With a presence in several Western states, Truly Nolen offers pest control services that focus on a holistic approach to pest management.\n\n6. **Clark Pest Control**: Primarily in California, Clark Pest Control is known for its personalized service and comprehensive pest management plans.\n\nWhen choosing a pest control company, it's beneficial to consider factors such as customer reviews, the specific services offered, pricing, and any guarantees or warranties.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:29:26+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 1,
+  "prompt_text": "What are the best pest control companies in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 3,
+  "response_text": "In the Southeast US, including Florida, Georgia, and Texas, several pest control companies are well-regarded for their services. Here are some of the top options:\n\n1. **Orkin**: Known for comprehensive pest control services, Orkin offers solutions for termites, rodents, and other pests. They have a strong presence throughout the Southeast and provide customized treatment plans.\n\n2. **Terminix**: Another national leader, Terminix provides a variety of pest control services, including termite protection and bed bug treatments. They have a good reputation for customer service and effective treatments.\n\n3. **Truly Nolen**: With a focus on environmentally friendly solutions, Truly Nolen offers pest and termite control services. They provide innovative treatments and have a strong presence in Florida and Georgia.\n\n4. **Massey Services**: Headquartered in Florida, Massey Services is renowned for its pest prevention, termite protection, and landscape services. They emphasize environmentally responsible treatments.\n\n5. **Arrow Exterminators**: Based in Georgia, Arrow Exterminators offers extensive pest control services, including wildlife control and insulation services, with a focus on customer satisfaction.\n\n6. **ABC Home & Commercial Services**: Particularly strong in Texas, ABC provides a wide range of services beyond pest control, including lawn care and handyman services. They are known for their expertise and reliability.\n\nWhen choosing a pest control company, consider factors such as customer reviews, service guarantees, pricing, and any specific pest issues you are experiencing. It’s also a good idea to get quotes from multiple companies to compare services and costs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:22:47+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 1,
+  "response_text": "When choosing a pest control provider in the Midwest, it's a good idea to compare several companies to find the best fit for your needs. Here are some well-regarded pest control companies you might consider:\n\n1. **Orkin**: Known for comprehensive pest control services and a strong national presence. They offer customized treatment plans and have trained technicians.\n\n2. **Terminix**: Offers a wide range of services, including termite and bed bug control. They're known for their expertise and nationwide coverage.\n\n3. **Ehrlich Pest Control**: Provides personalized pest control solutions and has a good reputation for customer service.\n\n4. **TruGreen**: While primarily a lawn care company, they offer pest control services that focus on outdoor pests.\n\n5. **Rose Pest Solutions**: A regional company with a strong presence in the Midwest, known for effective pest management and good customer service.\n\n6. **Plunkett's Pest Control**: A family-owned company that offers a range of pest control services with a focus on eco-friendly solutions.\n\n7. **Aptive Environmental**: Known for environmentally friendly pest control methods, offering innovative solutions.\n\nWhen comparing these companies, consider factors like:\n\n- **Services Offered**: Make sure they handle the specific pests you're dealing with.\n- **Pricing**: Compare quotes and service packages.\n- **Customer Reviews**: Look at reviews on sites like Google or Yelp to gauge customer satisfaction.\n- **Guarantees and Warranties**: Check if they offer follow-up services or guarantees for their work.\n- **Certifications**: Ensure they have proper licensing and certifications in your state.\n\nIt's a good idea to get quotes from a few companies and ask about their treatment plans before making a decision.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:28:10+00:00",
+  "has_unknown": true
+}

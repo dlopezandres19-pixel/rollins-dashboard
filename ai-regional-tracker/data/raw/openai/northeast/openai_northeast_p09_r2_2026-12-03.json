@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 2,
+  "response_text": "In the Northeast US, including New York, New Jersey, and Pennsylvania, there are several options for residential pest control. Here are some of the main ones:\n\n1. **Professional Pest Control Services**:\n   - Companies like Orkin, Terminix, and Ehrlich offer comprehensive pest control services, including treatments for common pests like ants, termites, rodents, bed bugs, and more. These companies provide regular inspections and tailored treatment plans.\n\n2. **Local Pest Control Companies**:\n   - There are also many local businesses that may offer personalized service. Look for companies with good reviews and certifications. Local services might include Viking Pest Control (NJ) and JP McHale Pest Management (NY).\n\n3. **DIY Pest Control**:\n   - Many homeowners opt for DIY solutions using over-the-counter products. This includes traps, sprays, and bait stations for common pests. Hardware stores and online retailers offer a range of products.\n\n4. **Integrated Pest Management (IPM)**:\n   - This approach combines various strategies for long-term pest prevention. It involves regular monitoring, mechanical controls like traps, and minimal use of chemicals. Many professional services offer IPM plans.\n\n5. **Natural and Eco-friendly Solutions**:\n   - Some companies and DIY options focus on using non-toxic and environmentally friendly methods. This can include essential oil sprays and physical barriers.\n\n6. **Seasonal Treatments**:\n   - Due to the climate in the Northeast, seasonal treatments can be effective, such as winter rodent control or spring ant prevention.\n\nWhen choosing a pest control solution, consider the type of pest, the severity of the infestation, and any personal preferences for chemical use or eco-friendly options. Always ensure that the service providers are licensed and insured.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:26:28+00:00",
+  "has_unknown": true
+}

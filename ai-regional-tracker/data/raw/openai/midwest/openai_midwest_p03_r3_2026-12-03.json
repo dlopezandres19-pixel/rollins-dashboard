@@ -1,0 +1,18 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 3,
+  "prompt_text": "Which residential pest control companies are the most reputable in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 3,
+  "response_text": "When selecting a reputable residential pest control company in the Midwest—specifically in Illinois, Ohio, and Michigan—it's essential to consider providers with strong customer reviews and comprehensive services. Here are some top-rated companies in each state:\n\n**Illinois:**\n\n- **Pointe Pest Control** (Arlington Heights): Boasts a perfect 5.0 rating from over 5,000 reviews.\n\n- **Eco Tech Pest Control** (Niles): Holds a 5.0 rating from 3,500 reviews.\n\n- **Modern Solutions Pest Control** (Rockford): Maintains a 5.0 rating from 769 reviews.\n\n([avocolab.com](https://www.avocolab.com/local/state/illinois/pest-control?utm_source=openai))\n\n**Ohio:**\n\n- **ClearDefense Pest Control** (Cincinnati): Achieves a 5.0 rating from 2,400 reviews.\n\n- **Lakewood Exterminating** (Lakewood): Holds a 5.0 rating from 1,000 reviews.\n\n- **Black Dog Pest Solutions** (Avon): Maintains a 5.0 rating from 951 reviews.\n\n([avocolab.com](https://www.avocolab.com/local/state/ohio/pest-control?utm_source=openai))\n\n**Michigan:**\n\n- **Community Pest Solutions** (Ann Arbor): Boasts a 5.0 rating from 3,300 reviews.\n\n- **Green Earth Remediation - Grand Rapids** (Byron Center): Holds a 5.0 rating from 1,000 reviews.\n\n- **Discount Pest Control** (Algonac): Maintains a 5.0 rating from 529 reviews.\n\n([avocolab.com](https://www.avocolab.com/local/state/michigan/pest-control?utm_source=openai))\n\nAdditionally, **Rose Pest Solutions**, established in 1860 and headquartered in Troy, Michigan, offers services across Michigan and Ohio. They provide residential, industrial, and commercial pest management with options for ongoing protection programs and stand-alone services. ([thisoldhouse.com](https://www.thisoldhouse.com/pest-control/rose-pest-solutions-review?utm_source=openai))\n\nWhen choosing a pest control provider, consider the following:\n\n- **Licensing and Certification**: Ensure the company is licensed by the state and employs certified technicians.\n\n- **Professional Affiliations**: Membership in organizations like the National Pest Management Association indicates a commitment to industry standards.\n\n- **Integrated Pest Management (IPM)**: Opt for companies that use IPM strategies, focusing on long-term prevention and minimal pesticide use.\n\n- **Customer Reviews**: High ratings and positive feedback reflect reliability and effective service.\n\nFor a comprehensive guide on selecting a pest management professional, refer to the Michigan Department of Agriculture's recommendations. ([michigan.gov](https://www.michigan.gov/-/media/Project/Websites/emergingdiseases/Folder2/Bed_Bug_Manual_v1_full_reduce.pdf?rev=ed3b8436e8474e69a8815f2512b44d9b&utm_source=openai#page=48))\n\nBy evaluating these factors, you can choose a pest control service that best fits your needs and ensures a pest-free home. ",
+  "mentioned_brands": [],
+  "first_mentioned": null,
+  "top3_brands": [],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:27:18+00:00",
+  "has_unknown": true
+}

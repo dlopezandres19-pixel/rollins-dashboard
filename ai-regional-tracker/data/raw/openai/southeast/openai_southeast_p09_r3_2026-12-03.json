@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 3,
+  "response_text": "In the Southeast US, including states like Florida, Georgia, and Texas, there are several options for residential pest control. Here are some of the main ones:\n\n1. **Professional Pest Control Services**:\n   - **Terminix**: Offers comprehensive pest control services, including termite and mosquito control, common in humid regions.\n   - **Orkin**: Known for a wide range of pest control solutions tailored to regional pests.\n   - **Massey Services**: Offers environmentally responsible pest control and specializes in termite prevention.\n   - **TruGreen**: Provides lawn and mosquito services, which can be important in managing outdoor pests.\n\n2. **DIY Pest Control**:\n   - **Store-Bought Products**: Products from brands like Raid, Ortho, and Hot Shot are available for those who prefer to handle pest control themselves.\n   - **Natural Remedies**: Utilizing essential oils, diatomaceous earth, or vinegar solutions can be effective for minor infestations.\n\n3. **Integrated Pest Management (IPM)**:\n   - Focuses on a combination of techniques such as biological control, habitat manipulation, and using resistant varieties to minimize pesticide use.\n\n4. **Preventive Measures**:\n   - Regular maintenance like sealing entry points, managing waste, and yard upkeep to prevent infestations.\n\n5. **Specialized Services**:\n   - For specific issues like termites or mosquitoes, there are companies that focus solely on these pests, offering specialized treatments like bait stations or fogging.\n\nIt's essential to choose a service that understands the local pest challenges in each state, as climates and common pests can vary significantly. Always ensure the company is licensed and offers a guarantee for their services.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin",
+    "Massey"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:24:24+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,29 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 3,
+  "response_text": "When choosing a pest control provider in the Southeast US, it's a good idea to compare several companies to find the best fit for your needs. Here's a list of reputable pest control companies you might consider:\n\n1. **Orkin**: Known for its comprehensive pest management services, Orkin has a strong presence throughout the Southeast.\n\n2. **Terminix**: Offers a wide range of services and is well-regarded for its customer service and expertise in termite control.\n\n3. **Massey Services**: Based in Florida, Massey is known for its personalized service and extensive experience with the local climate.\n\n4. **Arrow Exterminators**: A family-owned company with a significant presence in Georgia and surrounding states, offering eco-friendly options.\n\n5. **Truly Nolen**: Offers innovative pest control solutions and has a long history of serving customers in Florida and beyond.\n\n6. **Ehrlich Pest Control**: Provides customized pest control plans and is known for its professional service.\n\n7. **Aptive Environmental**: Focuses on environmentally friendly pest control options and has a growing presence in the Southeast.\n\n8. **Cook's Pest Control**: A regional company with a strong reputation in Georgia and Alabama, known for thorough and effective treatments.\n\nWhen comparing these companies, consider factors such as:\n\n- **Services Offered**: Make sure they cover the specific pests you are dealing with.\n- **Reputation and Reviews**: Check online reviews and ask for references if needed.\n- **Guarantees and Warranties**: Look for companies that stand by their work.\n- **Pricing**: Get quotes from multiple providers to ensure competitive pricing.\n- **Customer Service**: Assess their responsiveness and willingness to answer questions.\n\nBy evaluating these factors, you can choose the pest control company that best meets your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Aptive",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:24:12+00:00",
+  "has_unknown": true
+}

@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 2,
+  "response_text": "When choosing a pest control provider in the Midwest, it's a good idea to compare a few well-rated companies. Here are some options to consider:\n\n1. **Terminix**: A national company with a strong presence in the Midwest, offering a wide range of pest control services.\n\n2. **Orkin**: Another well-known national pest control company with comprehensive services and experienced technicians.\n\n3. **TruGreen**: While primarily known for lawn care, TruGreen also offers pest control services in some areas.\n\n4. **Ehrlich Pest Control**: Known for customized solutions and excellent customer service, they operate in several Midwest states.\n\n5. **Rose Pest Solutions**: A regional company with a long history, providing residential and commercial pest control in the Midwest.\n\n6. **Rove Pest Control**: Offers personalized services and has a good reputation in the Midwest region.\n\n7. **Local Providers**: Consider checking online reviews for local companies specific to your area in Illinois, Ohio, or Michigan. Local providers often have specialized knowledge about regional pests.\n\nWhen comparing these companies, consider the following factors:\n\n- **Services Offered**: Ensure they provide the specific pest control services you need.\n- **Pricing**: Get quotes from several companies to compare costs.\n- **Reputation**: Check online reviews and ratings on platforms like Yelp or Google.\n- **Guarantees**: Look for companies that offer satisfaction guarantees or free follow-ups if the pests return.\n- **Customer Service**: Evaluate their responsiveness and willingness to answer questions.\n\nBy comparing these aspects, you can find a pest control provider that best meets your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:28:15+00:00",
+  "has_unknown": true
+}

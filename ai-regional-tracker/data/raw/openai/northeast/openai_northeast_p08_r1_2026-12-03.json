@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "northeast",
+  "region_label": "Northeast",
+  "prompt_id": 8,
+  "prompt_text": "What pest control companies should I compare before choosing a provider in the Northeast US (New York, New Jersey, Pennsylvania)?",
+  "rep": 1,
+  "response_text": "When considering pest control companies in the Northeast US, particularly in New York, New Jersey, and Pennsylvania, it's a good idea to compare some of the well-known providers as well as local options. Here are a few to consider:\n\n1. **Orkin**: Known for their comprehensive pest control services and decades of experience.\n\n2. **Terminix**: Offers a wide range of pest control services and has a strong presence in the Northeast.\n\n3. **Ehrlich Pest Control**: Well-regarded in the region for their effective and environmentally friendly solutions.\n\n4. **TruGreen**: Offers pest control services alongside lawn care, which might be convenient if you need both.\n\n5. **Arrow Exterminators**: Provides specialized services and has a good reputation in the area.\n\n6. **Western Pest Services**: Offers a variety of pest management solutions and is based in the Northeast.\n\n7. **Local Providers**: Consider researching local companies with strong reviews. They often offer personalized service and knowledge of local pest issues.\n\nWhen comparing these companies, consider factors such as:\n\n- **Services Offered**: Ensure they offer solutions for the specific pests you're dealing with.\n  \n- **Pricing**: Get quotes and compare costs for services.\n\n- **Reputation**: Check online reviews and ratings on sites like Yelp or Google.\n\n- **Guarantees**: See if they offer any satisfaction guarantees or warranties.\n\n- **Certification and Licensing**: Ensure they are properly licensed and certified in your state.\n\n- **Customer Service**: Consider how responsive and helpful they are in communication.\n\nTaking the time to compare these aspects will help you find the best pest control provider for your needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Arrow Exterminators"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Arrow Exterminators"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:26:11+00:00",
+  "has_unknown": true
+}

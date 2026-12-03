@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 7,
+  "prompt_text": "Which pest control companies offer the best overall service for homeowners in the Southeast US (Florida, Georgia, Texas)?",
+  "rep": 1,
+  "response_text": "When looking for top pest control services in the Southeast US, including Florida, Georgia, and Texas, consider the following companies known for their comprehensive services and customer satisfaction:\n\n1. **Terminix**: Offers extensive pest control services and has a strong presence in the Southeast. They are known for their termite and bed bug treatments.\n\n2. **Orkin**: With over a century of experience, Orkin provides a wide range of pest control solutions. Their services include treatment for termites, rodents, and insects, with a focus on prevention and ongoing protection.\n\n3. **Massey Services**: Based in Florida, Massey is well-regarded in the region for their environmentally friendly solutions and comprehensive pest prevention programs.\n\n4. **Truly Nolen**: Known for their innovative solutions and eco-friendly practices, they offer a variety of pest control services, including termite and rodent control.\n\n5. **Arrow Exterminators**: Offers a range of services, including pest, termite, and mosquito control. They emphasize integrated pest management techniques.\n\nWhen choosing a pest control company, consider factors such as the specific pest issues you are facing, customer reviews, service guarantees, and whether they offer eco-friendly options. It's also a good idea to get quotes from multiple providers to compare services and pricing.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix",
+    "Rollins / Orkin",
+    "Massey"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:23:52+00:00",
+  "has_unknown": false
+}

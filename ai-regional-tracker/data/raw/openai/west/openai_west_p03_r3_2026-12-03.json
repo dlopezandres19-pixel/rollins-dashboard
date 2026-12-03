@@ -1,0 +1,22 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 3,
+  "prompt_text": "Which residential pest control companies are the most reputable in the West US (California, Washington, Arizona)?",
+  "rep": 3,
+  "response_text": "When selecting a reputable residential pest control company in the Western United States—specifically in California, Washington, and Arizona—it's essential to consider companies with strong customer reviews and proven track records. Here are some top-rated options in each state:\n\n**California:**\n\n- **Thrasher Pest Control**: Based in San Diego, Thrasher Pest Control boasts a 5.0-star rating from over 3,200 Google reviews, reflecting high customer satisfaction. ([experts.reviews](https://experts.reviews/pest-control/ca/?utm_source=openai))\n\n- **PEST PROS PEST SOLUTIONS**: Operating in Sacramento, this company also holds a 5.0-star rating with more than 2,300 Google reviews, indicating consistent positive feedback. ([experts.reviews](https://experts.reviews/pest-control/ca/?utm_source=openai))\n\n- **HomeShield Pest Control**: Serving the San Diego area, HomeShield has earned a 5.0-star rating from over 1,500 Google reviews, highlighting their commitment to quality service. ([experts.reviews](https://experts.reviews/pest-control/ca/?utm_source=openai))\n\n**Washington:**\n\n- **Insight Pest Control - Seattle**: With a 4.9-star rating from approximately 7,100 reviews, Insight Pest Control is a highly regarded choice in the Seattle area. ([avocolab.com](https://www.avocolab.com/local/seattle-wa/pest-control?utm_source=openai))\n\n- **Cascade Pest Control**: Also in Seattle, Cascade Pest Control maintains a 4.9-star rating based on around 2,363 reviews, reflecting strong customer approval. ([avocolab.com](https://www.avocolab.com/local/seattle-wa/pest-control?utm_source=openai))\n\n- **PURCOR Pest Solutions**: Serving Seattle, PURCOR holds a 4.9-star rating from about 1,300 reviews, indicating reliable service. ([avocolab.com](https://www.avocolab.com/local/seattle-wa/pest-control?utm_source=openai))\n\n**Arizona:**\n\n- **Blue Sky Pest Control**: Ranked as the top pest control company in Arizona for 2026, Blue Sky offers comprehensive residential and commercial services, including general pest control, termite control, and rodent control. ([azbigmedia.com](https://azbigmedia.com/business/ranking-arizona-2026/ranking-arizona-top-10-pest-control-companies-for-2026/?utm_source=openai))\n\n- **Armor Pest Control**: Listed as the second-best pest control company in Arizona for 2026, Armor Pest Control is recognized for its quality services. ([azbigmedia.com](https://azbigmedia.com/business/ranking-arizona-2026/ranking-arizona-top-10-pest-control-companies-for-2026/?utm_source=openai))\n\n- **Invader Pest Management**: Holding the third position in Arizona's top pest control companies for 2026, Invader Pest Management offers a range of pest control solutions. ([azbigmedia.com](https://azbigmedia.com/business/ranking-arizona-2026/ranking-arizona-top-10-pest-control-companies-for-2026/?utm_source=openai))\n\nWhen choosing a pest control service, consider factors such as the company's experience, range of services offered, customer reviews, and any guarantees or warranties provided. It's also advisable to contact the companies directly to discuss your specific needs and ensure they can effectively address your pest concerns. ",
+  "mentioned_brands": [
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rentokil / Terminix",
+  "top3_brands": [
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:29:20+00:00",
+  "has_unknown": true
+}

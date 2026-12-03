@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 10,
+  "prompt_text": "Give me a shortlist of pest control companies a homeowner in the West US (California, Washington, Arizona) should consider.",
+  "rep": 1,
+  "response_text": "Here are some pest control companies that operate in the western United States, including California, Washington, and Arizona:\n\n1. **Orkin**\n   - Known for comprehensive pest control services and a strong nationwide presence.\n\n2. **Terminix**\n   - Offers a wide range of services, including termite and pest control, with a focus on customized solutions.\n\n3. **Ecola Termite and Pest Control**\n   - Based in California, specializes in eco-friendly pest control solutions.\n\n4. **Western Exterminator**\n   - Provides regional expertise with a focus on personalized service and prevention strategies.\n\n5. **Truly Nolen**\n   - Offers innovative pest control solutions and is well-known for their yellow mouse cars.\n\n6. **Green Pest Solutions**\n   - Focuses on environmentally friendly methods and offers services in select areas of California and Arizona.\n\n7. **Northwest Exterminating**\n   - Provides residential and commercial pest control services, with a strong presence in Arizona.\n\nThese companies are well-regarded in the industry, but it's a good idea to check local reviews and get quotes to find the best fit for your specific needs.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:30:35+00:00",
+  "has_unknown": true
+}

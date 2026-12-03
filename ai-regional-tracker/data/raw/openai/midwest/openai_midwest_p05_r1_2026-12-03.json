@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 5,
+  "prompt_text": "Which pest control company should I choose for my home in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 1,
+  "response_text": "When choosing a pest control company in the Midwest US, such as Illinois, Ohio, or Michigan, consider the following reputable options:\n\n1. **Orkin**: Known for its comprehensive services and nationwide presence, Orkin offers tailored pest control solutions and has a strong reputation for customer service.\n\n2. **Terminix**: Another well-known company, Terminix provides a wide range of pest control services and has experienced technicians who can handle different types of infestations.\n\n3. **Truly Nolen**: With a focus on environmentally friendly pest control methods, Truly Nolen offers services in many areas across the Midwest.\n\n4. **Local Companies**: Consider local companies that have strong community ties and good reviews. They often have specialized knowledge about regional pests.\n\n5. **Ehrlich Pest Control**: Although more prominent on the East Coast, Ehrlich also services parts of the Midwest and offers customized pest management solutions.\n\nWhen selecting a company, look for:\n\n- **Certifications and licenses**: Ensure they are licensed in your state and have certified technicians.\n- **Customer reviews**: Check online reviews and ratings for reliability and effectiveness.\n- **Guarantees**: Some companies offer satisfaction guarantees or free follow-up services.\n- **Free inspections and quotes**: Many companies offer no-obligation inspections and quotes, which can help you compare services and prices.\n\nIt's a good idea to contact a few companies to discuss your specific needs and get estimates before making a decision.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:27:35+00:00",
+  "has_unknown": true
+}

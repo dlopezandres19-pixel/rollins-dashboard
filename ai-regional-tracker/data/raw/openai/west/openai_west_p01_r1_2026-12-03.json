@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "west",
+  "region_label": "West",
+  "prompt_id": 1,
+  "prompt_text": "What are the best pest control companies in the West US (California, Washington, Arizona)?",
+  "rep": 1,
+  "response_text": "Here are some well-regarded pest control companies in the Western U.S., particularly in California, Washington, and Arizona:\n\n1. **Orkin**: Known for their comprehensive pest control services, Orkin has a strong presence across the U.S., including the West Coast. They offer customized solutions and have a good reputation for customer service.\n\n2. **Terminix**: Another nationwide provider, Terminix offers a wide range of pest control services, including termite and bed bug removal. Their technicians are well-trained and knowledgeable.\n\n3. **Ecola Termite and Pest Control** (California): Specializes in eco-friendly pest control solutions. They focus on termite control and offer alternative, less toxic treatments.\n\n4. **Western Exterminator**: Operating in California, Western Exterminator provides reliable pest control services with a focus on customer satisfaction. They handle everything from ants and spiders to bed bugs and rodents.\n\n5. **Green Home Pest Control** (Arizona): Known for using environmentally friendly products, Green Home Pest Control serves the Phoenix area and offers services for a variety of pests.\n\n6. **Pest Solutions** (Washington): A local company with a strong reputation for effective pest control and excellent customer service. They offer solutions for both residential and commercial properties.\n\nWhen choosing a pest control company, consider factors such as the specific pest issue, environmental impact, customer reviews, and service guarantees. Always get a few quotes to compare pricing and service offerings.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:28:45+00:00",
+  "has_unknown": true
+}

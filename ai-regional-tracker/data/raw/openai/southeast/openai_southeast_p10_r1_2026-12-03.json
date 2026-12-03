@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "southeast",
+  "region_label": "Southeast",
+  "prompt_id": 10,
+  "prompt_text": "Give me a shortlist of pest control companies a homeowner in the Southeast US (Florida, Georgia, Texas) should consider.",
+  "rep": 1,
+  "response_text": "Here are some reputable pest control companies that homeowners in the Southeast US, including Florida, Georgia, and Texas, might consider:\n\n1. **Orkin Pest Control**  \n   - Well-known with a broad range of services.\n   - Offers customized plans and environmentally friendly options.\n\n2. **Terminix**  \n   - Offers comprehensive pest control services.\n   - Known for their termite protection and prevention.\n\n3. **Truly Nolen**  \n   - Family-owned company with innovative pest control solutions.\n   - Provides eco-friendly pest management services.\n\n4. **Arrow Exterminators**  \n   - Based in Atlanta, Georgia, with a strong presence in the Southeast.\n   - Offers termite control, mosquito prevention, and other services.\n\n5. **Massey Services**  \n   - Headquartered in Florida with extensive coverage in the Southeast.\n   - Offers pest prevention, termite protection, and lawn services.\n\n6. **ABC Home & Commercial Services**  \n   - Offers tailored pest management plans.\n   - Provides a wide range of home services beyond pest control.\n\nMake sure to check customer reviews and consult directly with the companies to find the best fit for your specific needs and location.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Massey",
+    "Arrow Exterminators",
+    "Truly Nolen"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix",
+    "Truly Nolen"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:24:29+00:00",
+  "has_unknown": true
+}

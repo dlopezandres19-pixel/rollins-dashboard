@@ -1,0 +1,24 @@
+{
+  "run_date": "2026-12-03",
+  "iso_week": "2026-W49",
+  "provider": "openai",
+  "model": "gpt-4o",
+  "region_id": "midwest",
+  "region_label": "Midwest",
+  "prompt_id": 9,
+  "prompt_text": "What are the main options for residential pest control in the Midwest US (Illinois, Ohio, Michigan)?",
+  "rep": 2,
+  "response_text": "In the Midwest US, including Illinois, Ohio, and Michigan, you have several options for residential pest control. Here are some of the main approaches:\n\n1. **Professional Pest Control Services**:\n   - **Orkin**: Known for comprehensive pest control solutions and experienced technicians.\n   - **Terminix**: Offers a range of services and guarantees for pest removal.\n   - **Ehrlich Pest Control**: Provides environmentally friendly options and customized plans.\n   - **TruGreen**: Although primarily known for lawn care, they offer pest control services.\n\n2. **DIY Pest Control**:\n   - **Insecticides and Traps**: Available at home improvement stores like Home Depot or Lowe's. Brands like Raid and Ortho offer various products for common pests.\n   - **Natural Remedies**: Use of essential oils, diatomaceous earth, or vinegar solutions to deter pests naturally.\n\n3. **Integrated Pest Management (IPM)**:\n   - A holistic approach that includes preventive measures, monitoring, and minimal use of chemicals. This approach focuses on long-term prevention and minimizing risks to health and the environment.\n\n4. **Local Pest Control Companies**:\n   - Many local companies offer specialized knowledge of regional pests and tailored services. It can be beneficial to look for local reviews and recommendations.\n\n5. **Preventive Measures**:\n   - Regular home maintenance like sealing cracks, proper waste management, and maintaining clean environments can help reduce pest invasions.\n\nWhen choosing a pest control method, consider the type of pest, the severity of the infestation, budget, and any environmental concerns you might have.",
+  "mentioned_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "first_mentioned": "Rollins / Orkin",
+  "top3_brands": [
+    "Rollins / Orkin",
+    "Rentokil / Terminix"
+  ],
+  "error": null,
+  "timestamp_utc": "2026-12-03T08:28:27+00:00",
+  "has_unknown": true
+}
