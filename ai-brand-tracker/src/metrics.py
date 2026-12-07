@@ -303,14 +303,35 @@ def _compute_composite(
     run_date: str,
     week: str,
     methodology_version: str,
+    min_responses: int = 50,
 ) -> list[dict]:
-    """Equal-weighted average of provider-level mention rates → AI Composite rows."""
+    """Equal-weighted average of provider-level mention rates → AI Composite rows.
+
+    Providers with fewer than ``min_responses`` valid responses are excluded from
+    the composite so that a near-empty run (e.g. API quota exhausted mid-week)
+    does not drag the average down artificially.
+    """
     rows = []
     if metrics_df.empty:
         return rows
 
+    # Build a set of (provider,) pairs that have enough valid responses.
+    # total_runs is the same for all brands within a provider for a given week,
+    # so we just take the max per provider.
+    provider_runs = (
+        metrics_df[metrics_df["entity_level"] == "brand"]
+        .groupby("provider")["total_runs"]
+        .max()
+    )
+    eligible_providers = set(
+        provider_runs[provider_runs >= min_responses].index
+    )
+
     for entity_level in ["brand", "company"]:
-        sub = metrics_df[metrics_df["entity_level"] == entity_level]
+        sub = metrics_df[
+            (metrics_df["entity_level"] == entity_level) &
+            (metrics_df["provider"].isin(eligible_providers))
+        ]
         if sub.empty:
             continue
 
