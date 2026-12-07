@@ -2468,9 +2468,10 @@ function buildRegionalData(allRows, regionId) {
   // Regional CSVs use provider values 'openai' / 'gemini' directly (no 'AI Composite' row)
   const REG_PROVIDER_MAP = { openai:'openai', gemini:'gemini' };
 
-  // Track max total_responses per provider per week to detect incomplete runs (e.g. quota exhausted)
-  const REG_TOTAL_RESP = { openai: Array(n).fill(0), gemini: Array(n).fill(0) };
-  const REG_MIN_RESPONSES = 50; // provider excluded from composite if below this threshold
+  // Count brand rows per provider per week to detect incomplete/empty runs
+  // A complete run has ~10 brand rows per region; 0 rows means the file was empty or missing
+  const REG_ROW_COUNT = { openai: Array(n).fill(0), gemini: Array(n).fill(0) };
+  const REG_MIN_ROWS = 3; // provider excluded from composite if fewer than this many brand rows
 
   rows.forEach(r => {
     const rawKey  = RAW_COMPANY_MAP[r.brand] || RAW_COMPANY_MAP[r.company];
@@ -2478,9 +2479,8 @@ function buildRegionalData(allRows, regionId) {
     if (!rawKey || !provKey) return;
     const wIdx = sortedWeeks.indexOf(r.week);
     if (wIdx < 0) return;
-    // Track total_responses to detect incomplete runs
-    const tr = parseFloat(r.total_responses) || 0;
-    if (tr > REG_TOTAL_RESP[provKey][wIdx]) REG_TOTAL_RESP[provKey][wIdx] = tr;
+    // Count rows per provider/week to detect empty or incomplete runs
+    REG_ROW_COUNT[provKey][wIdx]++;
     // Regional CSV: mention_rate/rank1_rate are decimals (1.0 = 100%) — multiply by 100
     const mr = (parseFloat(r.mention_rate) || 0) * 100;
     const r1 = (parseFloat(r.rank1_rate)   || 0) * 100;
@@ -2524,10 +2524,10 @@ function buildRegionalData(allRows, regionId) {
     });
   });
 
-  // Composite = avg of eligible providers (excluded if total_responses < REG_MIN_RESPONSES)
+  // Composite = avg of eligible providers (excluded if they have < REG_MIN_ROWS brand rows that week)
   DISPLAY_KEYS.forEach(k => {
     sortedWeeks.forEach((_,wIdx) => {
-      const eligProv = ['openai','gemini'].filter(p => REG_TOTAL_RESP[p][wIdx] >= REG_MIN_RESPONSES);
+      const eligProv = ['openai','gemini'].filter(p => REG_ROW_COUNT[p][wIdx] >= REG_MIN_ROWS);
       if (eligProv.length === 0) return; // no eligible provider — leave composite at 0
       const avg = arr => parseFloat((arr.reduce((a,b)=>a+b,0) / arr.length).toFixed(1));
       MRw[k]['composite'][wIdx]  = avg(eligProv.map(p => MRw[k][p][wIdx]));
