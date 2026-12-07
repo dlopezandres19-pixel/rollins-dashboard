@@ -169,3 +169,23 @@ week,run_date,provider,model,entity_level,company,brand,parent_ambiguous,methodo
 2026-11-23,2026-11-27,AI Composite,,company,Massey Services,,False,v1,,,6.33,,0.0,,0.0,,
 2026-11-23,2026-11-27,AI Composite,,company,Rentokil / Terminix,,False,v1,,,98.0,,31.33,,31.33,1.0,
 2026-11-23,2026-11-27,AI Composite,,company,Rollins,,False,v1,,,98.0,,31.33,,0.0,2.0,
+2026-12-07,2026-12-07,openai,gpt-4o-mini-2024-07-18,company,Anticimex,,False,v1,100,0,0.0,0,0.0,0,0.0,,0.0
+2026-12-07,2026-12-07,openai,gpt-4o-mini-2024-07-18,company,Aptive,,False,v1,100,0,0.0,0,0.0,0,0.0,,0.0
+2026-12-07,2026-12-07,openai,gpt-4o-mini-2024-07-18,company,Massey Services,,False,v1,100,1,1.0,0,0.0,0,0.0,6.0,0.52
+2026-12-07,2026-12-07,openai,gpt-4o-mini-2024-07-18,company,Rentokil / Terminix,,False,v1,100,95,95.0,94,94.0,94,94.0,1.0,49.74
+2026-12-07,2026-12-07,openai,gpt-4o-mini-2024-07-18,company,Rollins,,False,v1,100,95,95.0,94,94.0,0,0.0,2.0,49.74
+2026-12-07,2026-12-07,anthropic,claude-haiku-4-5-20251001,company,Anticimex,,False,v1,100,0,0.0,0,0.0,0,0.0,,0.0
+2026-12-07,2026-12-07,anthropic,claude-haiku-4-5-20251001,company,Aptive,,False,v1,100,0,0.0,0,0.0,0,0.0,,0.0
+2026-12-07,2026-12-07,anthropic,claude-haiku-4-5-20251001,company,Massey Services,,False,v1,100,20,20.0,0,0.0,0,0.0,,9.09
+2026-12-07,2026-12-07,anthropic,claude-haiku-4-5-20251001,company,Rentokil / Terminix,,False,v1,100,100,100.0,0,0.0,0,0.0,,45.45
+2026-12-07,2026-12-07,anthropic,claude-haiku-4-5-20251001,company,Rollins,,False,v1,100,100,100.0,0,0.0,0,0.0,,45.45
+2026-12-07,2026-12-07,gemini,gemini-3.5-flash-lite,company,Anticimex,,False,v1,5,0,0.0,0,0.0,0,0.0,,0.0
+2026-12-07,2026-12-07,gemini,gemini-3.5-flash-lite,company,Aptive,,False,v1,5,0,0.0,0,0.0,0,0.0,,0.0
+2026-12-07,2026-12-07,gemini,gemini-3.5-flash-lite,company,Massey Services,,False,v1,5,0,0.0,0,0.0,0,0.0,,0.0
+2026-12-07,2026-12-07,gemini,gemini-3.5-flash-lite,company,Rentokil / Terminix,,False,v1,5,5,100.0,0,0.0,0,0.0,,50.0
+2026-12-07,2026-12-07,gemini,gemini-3.5-flash-lite,company,Rollins,,False,v1,5,5,100.0,0,0.0,0,0.0,,50.0
+2026-12-07,2026-12-07,AI Composite,,company,Anticimex,,False,v1,,,0.0,,0.0,,0.0,,
+2026-12-07,2026-12-07,AI Composite,,company,Aptive,,False,v1,,,0.0,,0.0,,0.0,,
+2026-12-07,2026-12-07,AI Composite,,company,Massey Services,,False,v1,,,7.0,,0.0,,0.0,6.0,
+2026-12-07,2026-12-07,AI Composite,,company,Rentokil / Terminix,,False,v1,,,98.33,,31.33,,31.33,1.0,
+2026-12-07,2026-12-07,AI Composite,,company,Rollins,,False,v1,,,98.33,,31.33,,0.0,2.0,
