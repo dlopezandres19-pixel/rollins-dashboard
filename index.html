@@ -2468,12 +2468,19 @@ function buildRegionalData(allRows, regionId) {
   // Regional CSVs use provider values 'openai' / 'gemini' directly (no 'AI Composite' row)
   const REG_PROVIDER_MAP = { openai:'openai', gemini:'gemini' };
 
+  // Track max total_responses per provider per week to detect incomplete runs (e.g. quota exhausted)
+  const REG_TOTAL_RESP = { openai: Array(n).fill(0), gemini: Array(n).fill(0) };
+  const REG_MIN_RESPONSES = 50; // provider excluded from composite if below this threshold
+
   rows.forEach(r => {
     const rawKey  = RAW_COMPANY_MAP[r.brand] || RAW_COMPANY_MAP[r.company];
     const provKey = REG_PROVIDER_MAP[r.provider];
     if (!rawKey || !provKey) return;
     const wIdx = sortedWeeks.indexOf(r.week);
     if (wIdx < 0) return;
+    // Track total_responses to detect incomplete runs
+    const tr = parseFloat(r.total_responses) || 0;
+    if (tr > REG_TOTAL_RESP[provKey][wIdx]) REG_TOTAL_RESP[provKey][wIdx] = tr;
     // Regional CSV: mention_rate/rank1_rate are decimals (1.0 = 100%) — multiply by 100
     const mr = (parseFloat(r.mention_rate) || 0) * 100;
     const r1 = (parseFloat(r.rank1_rate)   || 0) * 100;
@@ -2517,12 +2524,15 @@ function buildRegionalData(allRows, regionId) {
     });
   });
 
-  // Composite = avg openai + gemini
+  // Composite = avg of eligible providers (excluded if total_responses < REG_MIN_RESPONSES)
   DISPLAY_KEYS.forEach(k => {
     sortedWeeks.forEach((_,wIdx) => {
-      MRw[k]['composite'][wIdx]  = parseFloat(((MRw[k]['openai'][wIdx]+MRw[k]['gemini'][wIdx])/2).toFixed(1));
-      R1w[k]['composite'][wIdx]  = parseFloat(((R1w[k]['openai'][wIdx]+R1w[k]['gemini'][wIdx])/2).toFixed(1));
-      SOVw[k]['composite'][wIdx] = parseFloat(((SOVw[k]['openai'][wIdx]+SOVw[k]['gemini'][wIdx])/2).toFixed(1));
+      const eligProv = ['openai','gemini'].filter(p => REG_TOTAL_RESP[p][wIdx] >= REG_MIN_RESPONSES);
+      if (eligProv.length === 0) return; // no eligible provider — leave composite at 0
+      const avg = arr => parseFloat((arr.reduce((a,b)=>a+b,0) / arr.length).toFixed(1));
+      MRw[k]['composite'][wIdx]  = avg(eligProv.map(p => MRw[k][p][wIdx]));
+      R1w[k]['composite'][wIdx]  = avg(eligProv.map(p => R1w[k][p][wIdx]));
+      SOVw[k]['composite'][wIdx] = avg(eligProv.map(p => SOVw[k][p][wIdx]));
     });
   });
 
